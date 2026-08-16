@@ -1,4 +1,4 @@
-# Bonjour, je suis Justine Kotin 
+# Bonjour, je suis M. Justine KOTIN
 
 Diplômée prochainement d'un Master en Géomatique et conduite des projets territoriaux.
 
@@ -11,24 +11,6 @@ Je suis passionnée par l'analyse spatiale, les systèmes d'information géograp
 - Aménagement du territoire
 - Télédétection
 - Analyse de données géospatiales
-
-## Compétences
-
-- QGIS
-- ArcGIS Pro
-- PostgreSQL / PostGIS
-- FME
-- Python
-- R
-
-## Projets
-
-### Observatoire de l'agroécologie et de l'alimentation
-Projet réalisé dans le cadre de mon stage à Montpellier Méditerranée Métropole.
-
-
-### Modélisation écologique des Tragelaphus au Bénin
-Analyse de la distribution spatiale et de l'habitat des espèces du genre Tragelaphus.
 
 ## Compétences
 
@@ -45,7 +27,21 @@ Analyse de la distribution spatiale et de l'habitat des espèces du genre Tragel
 
 ### Cartographie et visualisation
 - Cartographie thématique
-- Ana## Opportunités recherchées
+- Analyse spatiale
+- Tableaux de bord SIG
+
+## Projets
+
+### Observatoire de l'agroécologie et de l'alimentation
+Projet réalisé dans le cadre de mon stage à Montpellier Méditerranée Métropole.
+
+### Détermination de la limite altitudinale théorique de Pinus uncinata dans les Pyrénées
+Projet de recherche portant sur la modélisation et l'analyse spatiale de la distribution potentielle de Pinus uncinata en contexte montagnard.
+
+### Modélisation écologique des Tragelaphus spekii au Bénin
+Analyse de la distribution spatiale et de l'habitat de Tragelaphus spekii à l'aide d'approches de modélisation écologique.
+
+## Opportunités recherchées
 
 Je suis intéressée par des opportunités dans les domaines suivants :
 
@@ -53,10 +49,7 @@ Je suis intéressée par des opportunités dans les domaines suivants :
 - Analyse de données géospatiales
 - Environnement et biodiversité
 - Agriculture durable et agroécologie
-- Organismes internationaux et ONGlyse spatiale
-- Tableaux de bord SIG
-
-- 
+- Organismes internationaux et ONG
 
 ## Objectif professionnel
 
