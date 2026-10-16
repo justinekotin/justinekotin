@@ -1,6 +1,6 @@
 # Bonjour, je suis M. Justine KOTIN
 
-Diplômée prochainement d'un Master en Géomatique et conduite des projets territoriaux.
+Diplômée d'un Master en Géomatique et conduite des projets territoriaux.
 
 Je suis passionnée par l'analyse spatiale, les systèmes d'information géographique (SIG) et la valorisation des données environnementales pour l'aide à la décision.
 
@@ -32,8 +32,9 @@ Je suis passionnée par l'analyse spatiale, les systèmes d'information géograp
 
 ## Projets
 
-### Observatoire de l'agroécologie et de l'alimentation
-Projet réalisé dans le cadre de mon stage à Montpellier Méditerranée Métropole.
+### Observatoire de l’agriculture et de l’alimentation
+Contribution au développement de la phase démonstrateur de l’Observatoire de Montpellier Méditerranée Métropole : préparation et contrôle de données, traitements avec FME, production d’indicateurs territoriaux et visualisation avec ArcGIS Experience Builder et ArcGIS Dashboards.
+[Consulter la présentation du projet](https://github.com/justinekotin/Observatoire_agriculture_alimentation)
 
 ### Détermination de la limite altitudinale théorique de Pinus uncinata dans les Pyrénées
 Projet de recherche portant sur la modélisation et l'analyse spatiale de la distribution potentielle de Pinus uncinata en contexte montagnard.
