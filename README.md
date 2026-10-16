@@ -55,3 +55,18 @@ Je suis intéressée par des opportunités dans les domaines suivants :
 ## Objectif professionnel
 
 Développer une carrière internationale en géomatique, environnement et analyse de données.
+
+
+## Cartographie interactive
+
+#### Culture scientifique et patrimoine à Avignon
+
+Réalisation d’une carte interactive avec uMap et OpenStreetMap pour localiser une sélection de bibliothèques, de musées et de structures de culture scientifique à Avignon.
+
+**Compétences mobilisées :**
+- Cartographie web et géolocalisation
+- Structuration de l’information géographique
+- Personnalisation des marqueurs
+- Valorisation des données spatiales
+
+[Consulter la carte interactive](https://umap.openstreetmap.fr/fr/map/cartographie-des-structures-de-culture-scientifiqu_1473555#14/43.949249/4.805901)
