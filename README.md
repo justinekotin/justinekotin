@@ -62,7 +62,7 @@ Contribution au développement de la phase démonstrateur de l’Observatoire de
 [Consulter la présentation du projet](https://github.com/justinekotin/Observatoire_agriculture_alimentation)
 
 ### Détermination de la limite altitudinale théorique de Pinus uncinata dans les Pyrénées
-Projet de recherche portant sur la modélisation et l'analyse spatiale de la distribution potentielle de Pinus uncinata en contexte montagnard.
+Projet de recherche portant sur la modélisation et l'analyse spatiale de la distribution potentielle de Pinus uncinata en contexte montagnard. [Consulter la présentation du projet](https://github.com/justinekotin/pinus-uncinata-pyrenees/blob/main/Memoire_M1_Pinus_uncinata_Justine_KOTIN.pdf)
 
 ### Modélisation écologique des Tragelaphus spekii au Bénin
 Analyse de la distribution spatiale et de l'habitat de Tragelaphus spekii à l'aide d'approches de modélisation écologique.
