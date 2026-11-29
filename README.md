@@ -1,4 +1,4 @@
- Mahugnon Justine KOTIN
+# Mahugnon Justine KOTIN
 
 Diplômée d'un Master en Géomatique et conduite des projets territoriaux, je m'intéresse à l'analyse spatiale, aux systèmes d'information géographique (SIG) et à la valorisation des données géographiques pour l'aide à la décision.
 
@@ -14,21 +14,46 @@ Mes travaux portent notamment sur l'analyse territoriale, la gestion et le trait
 
 ## Compétences
 
-### SIG et bases de données
+### 1. Systèmes d'information géographique (SIG)
 - QGIS
 - ArcGIS Pro
+- ArcGIS Online
+
+### 2. Bases de données géographiques et traitement de données
 - PostgreSQL / PostGIS
+- SQL
 - FME
 
-### Analyse et programmation
-- Python
+### 3. Programmation et analyse de données
 - R
-- SQL
+- Python
 
-### Cartographie et visualisation
+### 4. Environnements de développement
+- Jupyter 
+- Visual Studio Code (VS Code)
+- RStudio
+
+### 5. Télédétection et traitement d'images
+- ENVI
+- Google Earth Engine (exploration et téléchargement de données satellitaires)
+- 
+### 6. Modélisation écologique 
+- BIOMOD2
+- GLM
+- Random Forest
+
+### 7. Cartographie et visualisation géographique
 - Cartographie thématique
 - Analyse spatiale
-- Tableaux de bord SIG
+- Webmapping
+- ArcGIS Experience Builder
+- ArcGIS Dashboards
+- uMap / OpenStreetMap
+
+### 8. Collecte de données de terrain
+- QField
+- KoboCollect
+- Collecte de données géolocalisées
 
 ## Projets
 
