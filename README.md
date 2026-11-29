@@ -1,8 +1,8 @@
-# Bonjour, je suis M. Justine KOTIN
+ Mahugnon Justine KOTIN
 
-Diplômée d'un Master en Géomatique et conduite des projets territoriaux.
+Diplômée d'un Master en Géomatique et conduite des projets territoriaux, je m'intéresse à l'analyse spatiale, aux systèmes d'information géographique (SIG) et à la valorisation des données géographiques pour l'aide à la décision.
 
-Je suis passionnée par l'analyse spatiale, les systèmes d'information géographique (SIG) et la valorisation des données environnementales pour l'aide à la décision.
+Mes travaux portent notamment sur l'analyse territoriale, la gestion et le traitement des données géographiques, la cartographie et les applications de la géomatique aux problématiques environnementales.
 
 ## Domaines d'intérêt
 
